@@ -1,0 +1,8 @@
+{
+    "files.associations": {
+        "stm32f4xx.h": "c",
+        "bsp_lwx_lib.h": "c",
+        "am_demodulate.h": "c",
+        "usart.h": "c"
+    }
+}
