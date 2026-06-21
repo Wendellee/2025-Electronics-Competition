@@ -1,0 +1,14 @@
+{
+    "files.associations": {
+        "app_lwx_uart.h": "c",
+        "bsp_hc4052.h": "c",
+        "bsp_ad9850.h": "c",
+        "stm32f4xx.h": "c",
+        "delay.h": "c",
+        "bsp_lwx_lib.h": "c",
+        "bsp_cd4051.h": "c",
+        "bsp_lwx_multi_adc.h": "c",
+        "limits": "c",
+        "memory": "c"
+    }
+}

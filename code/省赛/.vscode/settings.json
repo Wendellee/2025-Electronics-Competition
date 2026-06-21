@@ -1,0 +1,6 @@
+{
+    "files.associations": {
+        "usart.h": "c",
+        "bsp_lwx_signal_relay.h": "c"
+    }
+}

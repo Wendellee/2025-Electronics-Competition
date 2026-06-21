@@ -1,0 +1,10 @@
+{
+    "files.associations": {
+        "bsp_lwx_ad5933.h": "c",
+        "bsp_lwx_lib.h": "c",
+        "sram.h": "c",
+        "delay.h": "c",
+        "stm32f4xx.h": "c",
+        "sys.h": "c"
+    }
+}

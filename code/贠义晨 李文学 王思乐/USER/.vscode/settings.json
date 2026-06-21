@@ -1,0 +1,7 @@
+{
+    "files.associations": {
+        "bsp_lwx_lib.h": "c",
+        "bsp_lwx_multi_adc.h": "c",
+        "bsp_lwx_ad.h": "c"
+    }
+}
